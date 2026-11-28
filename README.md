@@ -122,3 +122,6 @@ The notebook removes or replaces data quality issues, converts categorical featu
 If the application reports that a model file is missing, verify that all three `.pkl` files are in the project directory and that their filenames match `knn_heart.pkl`, `scaler.pkl`, and `columns.pkl`.
 
 If the saved feature order does not match, retrain or regenerate `columns.pkl` and ensure it contains the same 15 columns expected by `app.py`.
+
+## Live on:
+<a href="https://heart-projectgit-apphjxmykscglujk4gswj6c.streamlit.app/"> View here</a>
